@@ -1,0 +1,31 @@
+body
+{
+font-family: "calibri","segoe", sans-serif;
+background-color: #f3f0ff;
+color: #303;
+margin: 0;
+padding: 20px;
+}
+.container {
+    max-width: 600px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba (0,0,0,0.1);
+}
+h1{
+    color: #4b2aad;
+    text-align: center;
+}
+h2
+{
+margin-top: 20px;
+color: #444;
+}
+hr{
+    border: none;
+    height: 1px;
+    background-color: #ddd;
+    margin: 20px 0;
+}
